@@ -1768,9 +1768,9 @@ dependencies = [
 
 [[package]]
 name = "rat-focus"
-version = "2.3.0"
+version = "2.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "06c16ba89b935c98386376eece105a471773d3644249b3339caf2e388ce65d69"
+checksum = "1d117c0be4a88eddc0de95514019475b6ed0f1e43ef79ce2bdf5611fba64e954"
 dependencies = [
  "fxhash",
  "log",
