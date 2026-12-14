@@ -43,5 +43,5 @@ termbg            = "0.6.2"
 thiserror         = "2.0.21"
 toml              = "1.2.2+spec-1.1.0"
 tui-tree-widget   = "0.24.1"
-walkdir           = "2.5.1"
+walkdir           = "3.1.0"
 lingora-core      = { version = "0.4.17-alpha", path = "packages/core" }
