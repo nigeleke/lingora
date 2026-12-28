@@ -1181,7 +1181,7 @@ dependencies = [
  "directories",
  "fluent4rs",
  "lingora-core",
- "rat-event",
+ "rat-event 3.0.0",
  "rat-focus",
  "rat-text",
  "ratatui",
@@ -1767,6 +1767,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "rat-event"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dd4f74ec8df36b068986c6d177b015d1ee5abeda04243a57cd0fb648415ebdb0"
+dependencies = [
+ "log",
+ "ratatui-core",
+ "ratatui-crossterm",
+]
+
+[[package]]
 name = "rat-focus"
 version = "2.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1774,7 +1785,7 @@ checksum = "1d117c0be4a88eddc0de95514019475b6ed0f1e43ef79ce2bdf5611fba64e954"
 dependencies = [
  "fxhash",
  "log",
- "rat-event",
+ "rat-event 2.2.1",
  "ratatui-core",
  "ratatui-crossterm",
 ]
@@ -1795,7 +1806,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "0fae8f45556e46672ea09749b3744ceed48d634278acf9c7209f7a39cc0e1dad"
 dependencies = [
  "log",
- "rat-event",
+ "rat-event 2.2.1",
  "rat-reloc",
  "ratatui-core",
  "ratatui-crossterm",
@@ -1815,7 +1826,7 @@ dependencies = [
  "log",
  "pure-rust-locales",
  "rat-cursor",
- "rat-event",
+ "rat-event 2.2.1",
  "rat-focus",
  "rat-reloc",
  "rat-scrolled",
