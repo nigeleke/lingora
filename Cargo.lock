@@ -752,11 +752,10 @@ checksum = "77ce24cb58228fbb8aa041425bb1050850ac19177686ea6e0f41a70416f56fdb"
 
 [[package]]
 name = "format_num_pattern"
-version = "0.9.7"
+version = "1.0.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "6dcfcc9451110d543dd905a51242093868b7facf970dbdc9f875f1720b5f6383"
+checksum = "c06a6145f7832779612f9c5f00d62d61e99c0522143b93d452c658b6ae352db5"
 dependencies = [
- "log",
  "memchr",
  "pure-rust-locales",
 ]
@@ -1181,8 +1180,8 @@ dependencies = [
  "directories",
  "fluent4rs",
  "lingora-core",
- "rat-event",
- "rat-focus",
+ "rat-event 2.2.1",
+ "rat-focus 2.4.1",
  "rat-text",
  "ratatui",
  "ratatui-themes",
@@ -1767,6 +1766,17 @@ dependencies = [
 ]
 
 [[package]]
+name = "rat-event"
+version = "3.0.0"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "dd4f74ec8df36b068986c6d177b015d1ee5abeda04243a57cd0fb648415ebdb0"
+dependencies = [
+ "log",
+ "ratatui-core",
+ "ratatui-crossterm",
+]
+
+[[package]]
 name = "rat-focus"
 version = "2.4.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -1774,7 +1784,20 @@ checksum = "1d117c0be4a88eddc0de95514019475b6ed0f1e43ef79ce2bdf5611fba64e954"
 dependencies = [
  "fxhash",
  "log",
- "rat-event",
+ "rat-event 2.2.1",
+ "ratatui-core",
+ "ratatui-crossterm",
+]
+
+[[package]]
+name = "rat-focus"
+version = "3.0.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "f6150ca7d97dc883f7932d453e9295ed28d7061e3d687cb750c7475bd2d58153"
+dependencies = [
+ "fxhash",
+ "log",
+ "rat-event 3.0.0",
  "ratatui-core",
  "ratatui-crossterm",
 ]
@@ -1790,12 +1813,13 @@ dependencies = [
 
 [[package]]
 name = "rat-scrolled"
-version = "2.0.3"
+version = "2.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0fae8f45556e46672ea09749b3744ceed48d634278acf9c7209f7a39cc0e1dad"
+checksum = "e29e786441338a0ea8b21705da83a004946e34a2b04890d6a75eeb7acb992b97"
 dependencies = [
  "log",
- "rat-event",
+ "rat-event 3.0.0",
+ "rat-focus 3.0.1",
  "rat-reloc",
  "ratatui-core",
  "ratatui-crossterm",
@@ -1804,9 +1828,9 @@ dependencies = [
 
 [[package]]
 name = "rat-text"
-version = "3.2.0"
+version = "4.0.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "9a675534ddc5a6485485e078542f892c5a2e384e1cc30e8ce24198424566c27f"
+checksum = "6a86adbb3a13080a84ad71b3c64fb43c8f067486265b7fa56ca65ce9ab4f5de5"
 dependencies = [
  "chrono",
  "dyn-clone",
@@ -1815,8 +1839,8 @@ dependencies = [
  "log",
  "pure-rust-locales",
  "rat-cursor",
- "rat-event",
- "rat-focus",
+ "rat-event 3.0.0",
+ "rat-focus 3.0.1",
  "rat-reloc",
  "rat-scrolled",
  "ratatui-core",
