@@ -13,7 +13,6 @@ Core code for lingora-cli and lingora-tui.
 [dependencies]
 clap            = { workspace = true, features = ["derive", "color"] }
 fluent4rs       = { workspace = true, features = ["parser-chumsky", "hash", "walker"] }
-futures         = { workspace = true }
 icu_locale_core = { workspace = true, features = ["alloc", "serde"] }
 path-clean      = { workspace = true }
 proc-macro2     = { workspace = true }
